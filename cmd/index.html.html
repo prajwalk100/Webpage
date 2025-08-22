@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prajwal | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script> <!-- FontAwesome -->
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav class="container">
+      <h2 class="logo">Prajwal<span>.</span></h2>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero container">
+    <div class="hero-content">
+      <h1>Hello, I'm <span>Prajwal</span></h1>
+      <p>A Web Developer passionate about creating modern & responsive websites.</p>
+      <a href="#projects" class="btn">View Projects</a>
+      <a href="#contact" class="btn-outline">Hire Me</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://via.placeholder.com/400x400" alt="Profile Image">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about container">
+    <h2>About Me</h2>
+    <p>
+      I specialize in front-end development with skills in HTML, CSS, JavaScript, and modern frameworks.
+      I love solving problems, designing clean UIs, and building interactive experiences.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills container">
+    <h2>My Skills</h2>
+    <div class="skill-bars">
+      <div class="skill">
+        <p>HTML</p>
+        <div class="bar"><span style="width:90%"></span></div>
+      </div>
+      <div class="skill">
+        <p>CSS</p>
+        <div class="bar"><span style="width:85%"></span></div>
+      </div>
+      <div class="skill">
+        <p>JavaScript</p>
+        <div class="bar"><span style="width:75%"></span></div>
+      </div>
+      <div class="skill">
+        <p>React</p>
+        <div class="bar"><span style="width:70%"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects container">
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <i class="fas fa-user"></i>
+        <h3>Portfolio Website</h3>
+        <p>A modern personal website built with HTML, CSS & JS.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-tasks"></i>
+        <h3>To-Do App</h3>
+        <p>Task management app with local storage & filters.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-cloud-sun"></i>
+        <h3>Weather App</h3>
+        <p>Fetches live weather data using an API.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="testimonials container">
+    <h2>Testimonials</h2>
+    <div class="grid">
+      <div class="testimonial">
+        <p>"Prajwal is a talented developer who delivers high-quality work on time!"</p>
+        <h4>- Client A</h4>
+      </div>
+      <div class="testimonial">
+        <p>"His portfolio designs are modern and responsive. Highly recommend."</p>
+        <h4>- Client B</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact container">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <div class="socials">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Prajwal. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
